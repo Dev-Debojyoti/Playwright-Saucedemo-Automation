@@ -1,16 +1,30 @@
-👨‍💻 Author
 
-Debojyoti Das
+\# 🎭 Playwright SauceDemo Automation
 
-QA / Manual Testing | Playwright Automation | API Testing
+End-to-end web automation testing project built using \*\*Playwright with JavaScript\*\* for the SauceDemo e-commerce demo application.
 
-GitHub: https://github.com/Dev-Debojyoti
+The project automates key user workflows including login, inventory, cart, checkout, and menu functionality using Playwright's built-in locators, assertions, hooks, and reusable helper functions.
 
-================================================================================================
+\---
 
-![image]({(https://img.shields.io/badge/Playwright-45ba4b?style=for-the-badge&logo=Playwright&logoColor=white)})
-![image]({https://img.shields.io/badge/JavaScript-323330?style=for-the-badge&logo=javascript&logoColor=F7DF1E})
-![image]({https://img.shields.io/badge/Node%20js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white})
+\## 📌 Project Overview
+
+This project demonstrates practical UI automation testing using Playwright and JavaScript.
+
+The automation suite covers positive and negative functional scenarios across the major modules of the SauceDemo application.
+
+\### Application Under Test
+
+\*\*SauceDemo\*\*
+
+https://www.saucedemo.com/
+
+\---
+
+
+![Playwright](https://img.shields.io/badge/Playwright-45ba4b?style=for-the-badge&logo=Playwright&logoColor=white)
+![Javascript](https://img.shields.io/badge/JavaScript-323330?style=for-the-badge&logo=javascript&logoColor=F7DF1E)
+![NodeJs](https://img.shields.io/badge/Node%20js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
 
 
 ===================================================================================================
@@ -41,48 +55,6 @@ SCREENSHOTS:
 
 ======================================================================================================
 
-
-\# 🎭 Playwright SauceDemo Automation
-
-
-
-End-to-end web automation testing project built using \*\*Playwright with JavaScript\*\* for the SauceDemo e-commerce demo application.
-
-
-
-The project automates key user workflows including login, inventory, cart, checkout, and menu functionality using Playwright's built-in locators, assertions, hooks, and reusable helper functions.
-
-
-
-\---
-
-
-
-\## 📌 Project Overview
-
-
-
-This project demonstrates practical UI automation testing using Playwright and JavaScript.
-
-
-
-The automation suite covers positive and negative functional scenarios across the major modules of the SauceDemo application.
-
-
-
-\### Application Under Test
-
-
-
-\*\*SauceDemo\*\*
-
-
-
-https://www.saucedemo.com/
-
-
-
-\---
 
 
 
@@ -547,6 +519,16 @@ Advanced reporting
 Screenshots and video capture
 
 GitHub Actions CI/CD
+
+====================================================================================================================================
+
+👨‍💻 Author
+
+Debojyoti Das
+
+QA / Manual Testing | Playwright Automation | API Testing
+
+GitHub: https://github.com/Dev-Debojyoti
 
 
 
