@@ -6,8 +6,40 @@ QA / Manual Testing | Playwright Automation | API Testing
 
 GitHub: https://github.com/Dev-Debojyoti
 
-===================================================================================
+================================================================================================
 
+![image]({(https://img.shields.io/badge/Playwright-45ba4b?style=for-the-badge&logo=Playwright&logoColor=white)})
+![image]({https://img.shields.io/badge/JavaScript-323330?style=for-the-badge&logo=javascript&logoColor=F7DF1E})
+![image]({https://img.shields.io/badge/Node%20js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white})
+
+
+===================================================================================================
+
+SCREENSHOTS:
+<img width="1600" height="900" alt="kromastudio-1786306017240" src="https://github.com/user-attachments/assets/c7c74e79-e3fc-4f6f-a149-6eae238ee3a7" />
+
+
+<img width="1600" height="900" alt="kromastudio-1786305989444" src="https://github.com/user-attachments/assets/93201567-8008-426b-820d-2996b1ece552" />
+
+
+<img width="1600" height="900" alt="kromastudio-1786305964685" src="https://github.com/user-attachments/assets/f2d558be-d82e-4378-9e56-c41c0712956a" />
+
+
+<img width="1600" height="900" alt="kromastudio-1786305776590" src="https://github.com/user-attachments/assets/f0ffe1a1-ee95-4e08-aa86-6ff34347df40" />
+
+
+<img width="1600" height="900" alt="kromastudio-1786305938553" src="https://github.com/user-attachments/assets/0cdfcc9d-0e52-41f1-a053-04b7c43bd850" />
+
+
+<img width="1600" height="900" alt="kromastudio-1786305901312" src="https://github.com/user-attachments/assets/91031d6c-9da3-460f-8f87-ae5f06efd46b" />
+
+
+
+<img width="1600" height="900" alt="kromastudio-1786305776590" src="https://github.com/user-attachments/assets/1cea8d42-682a-41b4-81d6-2d8ab9122168" />
+
+
+
+======================================================================================================
 
 
 \# 🎭 Playwright SauceDemo Automation
@@ -308,7 +340,7 @@ Git
 
 
 
-git clone <YOUR\_GITHUB\_REPOSITORY\_URL>
+git clone https://github.com/Dev-Debojyoti/Playwright-Saucedemo-Automation
 
 
 
