@@ -2,10 +2,10 @@ import { test, expect } from '@playwright/test';
 
 // login helper function
 
-async function login(page, username, password){
+async function login(page, username, password) {
 
     await page.goto('https://www.saucedemo.com');
-       
+
     await page.getByPlaceholder('Username').fill(username);
     await page.getByPlaceholder('Password').fill(password);
     await page.getByRole('button', { name: 'Login' }).click();
@@ -22,7 +22,7 @@ test.describe('Menu Page', () => {
     });
 
 
-    test('MENU_001 - Verify user can log out successfully', async({ page }) => {
+    test('MENU_001 - Verify user can log out successfully', async ({ page }) => {
 
         // Open the menu
 
@@ -40,11 +40,11 @@ test.describe('Menu Page', () => {
 
         await expect(page.getByRole('button', { name: 'Login' })).toBeVisible();
 
-    
+
     });
 
 
-    test('MENU_002 - Verify reset app state clears cart', async({ page }) => {
+    test('MENU_002 - Verify reset app state clears cart', async ({ page }) => {
 
         // Add a Product to Cart
 
@@ -59,7 +59,7 @@ test.describe('Menu Page', () => {
         await page.getByRole('button', { name: 'Open Menu' }).click();
 
         // Click on Reset Application state
-        
+
         await page.getByRole('link', { name: 'Reset App State' }).click();
 
         // Verify Cart badge value reset to 0
@@ -70,7 +70,7 @@ test.describe('Menu Page', () => {
     });
 
 
-    test('MENU_003 - Verify about page user navigation', async({ page }) => {
+    test('MENU_003 - Verify about page user navigation', async ({ page }) => {
 
         // Click on menu
 
