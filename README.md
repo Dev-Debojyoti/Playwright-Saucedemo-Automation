@@ -49,10 +49,6 @@ SCREENSHOTS:
 
 
 
-<img width="1600" height="900" alt="kromastudio-1786305776590" src="https://github.com/user-attachments/assets/1cea8d42-682a-41b4-81d6-2d8ab9122168" />
-
-
-
 ======================================================================================================
 
 
